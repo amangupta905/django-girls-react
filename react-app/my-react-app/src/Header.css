@@ -1,0 +1,60 @@
+.header {
+    background: linear-gradient(90deg, #0f172a, #1e3a8a);
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.auth {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.login,
+.signup {
+    text-decoration: none;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.login:hover,
+.signup:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.add-post {
+    background: #38bdf8;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-weight: 600;
+    color: #0f172a;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-post:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}

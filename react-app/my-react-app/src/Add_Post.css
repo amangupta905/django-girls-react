@@ -1,0 +1,119 @@
+.add-post-container {
+    min-height: 100vh;
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.add-post-card {
+    width: 520px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.add-post-card:hover {
+    transform: translateY(-2px);
+}
+
+.add-post-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: 600;
+}
+
+.form-group {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #444;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    background: #fafafa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #4c7cf3;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(76, 124, 243, 0.08);
+}
+
+.form-group textarea {
+    height: 130px;
+    resize: none;
+}
+
+.checkbox {
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.checkbox input {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #4c7cf3, #6a5af9);
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(76, 124, 243, 0.3);
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+select {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    background: #fafafa;
+    transition: 0.2s ease;
+}
+
+select:focus {
+    outline: none;
+    border-color: #4c7cf3;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(76, 124, 243, 0.08);
+}
+
+input[type="file"] {
+    background: white;
+    padding: 10px;
+    cursor: pointer;
+}
